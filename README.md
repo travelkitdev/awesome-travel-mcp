@@ -2,7 +2,7 @@
 
 > Auto-generated weekly from the source-verified **[TravelKit.dev](https://travelkit.dev)** catalog (CC BY 4.0). Every server links to primary documentation, verified origin (`Official` / `Community`), and booking capability.
 
-- **Total Published Travel MCP Servers:** 133 (108 official, 7 first-party TravelKit, 18 community)
+- **Total Published Travel MCP Servers:** 134 (109 official, 7 first-party TravelKit, 18 community)
 - **Direct Booking Capability:** 16 servers — full sourced matrix at **[travelkit.dev/bookable-mcps](https://travelkit.dev/bookable-mcps)**
 - **Live Reachability Status:** **[travelkit.dev/status](https://travelkit.dev/status)** · **9 Keyless Mock Sandboxes:** **[travelkit.dev/mock](https://travelkit.dev/mock)**
 
@@ -86,7 +86,7 @@
 - **[Swiss public transport MCP (Transport API)](https://travelkit.dev/mcp/opendata-ch-transport-mcp)** (Official · Read-Only) `https://transport.opendata.ch/mcp` — Official Opendata.ch MCP server for Swiss public transport stations, connections and departures with real-time delays.
 - **[Traintrackr](https://travelkit.dev/mcp/traintrackr-mcp)** (Official · Read-Only) `https://traintrackr.live/mcp` — Official Traintrackr MCP server for live GB National Rail departures, platforms, timetables and journey planning.
 
-### Hotels, Lodging & PMS (16)
+### Hotels, Lodging & PMS (17)
 
 - **[Accor (ALL) MCP Connector](https://travelkit.dev/mcp/accor-all-mcp)** (Official · Read-Only) — Official native hotel search MCP connector from Accor (ALL – Accor Live Limitless) for AI assistants such as Claude and ChatGPT.
 - **[Apaleo MCP server](https://travelkit.dev/mcp/apaleo-mcp)** (Official · Unknown) `https://mcp.apaleo.com/mcp` — Hosted Apaleo MCP server exposing the Apaleo PMS API to AI assistants, with OAuth 2.0 and role-based access.
@@ -94,6 +94,7 @@
 - **[Booking.com MCP server (Demand API partners)](https://travelkit.dev/mcp/booking-com-demand-mcp)** (Official · Read-Only) `https://demandapi-mcp.booking.com/v1/sp/mcp/` — Hosted MCP server for approved Booking.com Demand API partners, exposing travel search tools over Streamable HTTP.
 - **[Cloudbeds Developers MCP](https://travelkit.dev/mcp/cloudbeds-developers-mcp)** (Official · Read-Only) `https://developers.cloudbeds.com/mcp` — Official Cloudbeds developer documentation MCP server assisting engineers building Cloudbeds PMS integrations.
 - **[Engine Corporate Travel MCP](https://travelkit.dev/mcp/engine-mcp)** (Official · Book + Pay) `https://mcp.engine.com` — Official hosted Engine MCP server for policy-compliant corporate hotel and business trip search and booking.
+- **[Etstur Hotel Search MCP](https://travelkit.dev/mcp/etstur-mcp)** (Official · Read-Only) `https://mcp.etstur.com/mcp` — Official keyless, read-only Etstur MCP server for searching hotels, resolving hotel names, filtering facilities and comparing verified hotel details.
 - **[Expedia Travel Recommendations MCP Server](https://travelkit.dev/mcp/expedia-group-travel-recommendations-mcp)** (Official · Unknown) — MCP server from Expedia Group's GitHub org exposing Expedia travel recommendations for hotels, flights, activities and cars.
 - **[Gondola Travel & Loyalty MCP](https://travelkit.dev/mcp/gondola-mcp)** (Official · Book + Pay) `https://mcp.gondola.ai/mcp` — Official hosted Gondola MCP server comparing cash prices and points redemptions across hotels, flights and cars.
 - **[Guesty MCP Server (Beta)](https://travelkit.dev/mcp/guesty-mcp)** (Official · Read-Only) `https://mcp.guesty.com/v1` — Official read-only beta MCP server for Guesty short-term rental PMS listings, reservations and property operations.
