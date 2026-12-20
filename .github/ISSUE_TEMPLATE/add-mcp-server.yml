@@ -1,0 +1,52 @@
+name: Add a Travel MCP Server
+description: Suggest a missing travel MCP server without opening a Pull Request.
+title: "[MCP]: "
+labels: ["new-mcp"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: MCP Server Name
+      placeholder: e.g. Duffel Flights MCP
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary Source URL (Official docs, GitHub repo, or Official MCP Registry)
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: endpoint
+    attributes:
+      label: Remote MCP Endpoint URL (optional, if hosted)
+      placeholder: https://mcp.example.com/mcp
+  - type: dropdown
+    id: origin
+    attributes:
+      label: Origin
+      options:
+        - Official (maintained by the travel provider)
+        - Community (third-party open-source repository)
+    validations:
+      required: true
+  - type: dropdown
+    id: booking
+    attributes:
+      label: Can this MCP server create real bookings or execute payments?
+      options:
+        - Read-Only / Search only
+        - Checkout Handoff (returns booking link)
+        - Direct Booking (creates reservation via MCP tools)
+        - Payments Only
+        - Unknown
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Short factual summary
+      placeholder: One sentence describing what travel tools this MCP server exposes.
+    validations:
+      required: true
