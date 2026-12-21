@@ -2,7 +2,7 @@
 
 > Auto-generated weekly from the source-verified **[TravelKit.dev](https://travelkit.dev)** catalog (CC BY 4.0). Every server links to primary documentation, verified origin (`Official` / `Community`), and booking capability.
 
-- **Total Published Travel MCP Servers:** 137 (112 official, 7 first-party TravelKit, 18 community)
+- **Total Published Travel MCP Servers:** 138 (113 official, 7 first-party TravelKit, 18 community)
 - **Direct Booking Capability:** 16 servers — full sourced matrix at **[travelkit.dev/bookable-mcps](https://travelkit.dev/bookable-mcps)**
 - **Live Reachability Status:** **[travelkit.dev/status](https://travelkit.dev/status)** · **9 Keyless Mock Sandboxes:** **[travelkit.dev/mock](https://travelkit.dev/mock)**
 
@@ -136,7 +136,7 @@
 - **[Zabihah MCP connector](https://travelkit.dev/mcp/zabihah-mcp)** (Official · Read-Only) `https://www.zabihah.com/api/mcp` — Hosted read-only MCP connector for Zabihah's halal restaurant and mosque data, including halal status and prayer times.
 - **[Zomato MCP server](https://travelkit.dev/mcp/zomato-mcp)** (Official · Payments Only) `https://mcp-server.zomato.com/mcp` — Hosted MCP server from Zomato for restaurant discovery, menu browsing, cart building, food ordering and QR code payment.
 
-### travel-data (8)
+### travel-data (9)
 
 - **[Airport Lounge List MCP Server](https://travelkit.dev/mcp/airport-lounge-list-mcp)** (Official · Read-Only) `https://mcp.airportloungelist.com/mcp` — Official hosted MCP server for airport lounges: search by airport, access by card or membership, networks and busyness.
 - **[currencyapi MCP Server](https://travelkit.dev/mcp/currencyapi-mcp)** (Official · Read-Only) `https://api.currencyapi.com/mcp` — Official hosted currencyapi MCP server for live and historical FX rates with public tool listing and key-gated calls.
@@ -145,6 +145,7 @@
 - **[FlightQueue MCP Server](https://travelkit.dev/mcp/flightqueue-mcp)** (Official · Read-Only) `https://mcp.flightqueue.com/mcp` — Official hosted FlightQueue MCP server for airport security waits, FAA delays, EES border queues, terminals and baggage data.
 - **[Frankfurter Currency MCP](https://travelkit.dev/mcp/frankfurter-mcp)** (Official · Read-Only) `https://mcp.frankfurter.dev/` — Official keyless hosted MCP server for live and historical central-bank foreign exchange reference rates.
 - **[Get My eSIM MCP Server](https://travelkit.dev/mcp/getmyesim-mcp)** (Official · Checkout Handoff) `https://mcp.getmyesim.com/mcp` — Official account-free hosted MCP server for searching and comparing international travel eSIM data plans.
+- **[Inbox eSIM MCP Server](https://travelkit.dev/mcp/inbox-esim-mcp)** (Official · Checkout Handoff) `https://inboxesim.com/mcp` — Official keyless MCP server for travel eSIMs in 200+ countries: plan search, 50-brand price comparison, device checks and checkout links.
 - **[Perk MCP Server](https://travelkit.dev/mcp/perk-mcp)** (Official · Unknown) — Official Perk (formerly TravelPerk) remote MCP server with OAuth 2.0 PKCE for corporate trips, expenses, invoices, cards and travel policies.
 
 ### Visa, Entry & Passenger Rights (9)
@@ -191,7 +192,6 @@
 
 <!-- COMMUNITY_ADDITIONS_START -->
 <!-- Open a Pull Request adding your Travel MCP server below! Merged PRs are preserved across catalog syncs and promoted into TravelKit.dev with a dedicated listing page & SVG badge. -->
-- **[Inbox eSIM MCP Server](https://inboxesim.com/mcp-docs)** (Official · Checkout Handoff) `https://inboxesim.com/mcp` — Official keyless MCP server for travel eSIMs in 200+ countries: plan search, prices across about 50 brands, purchase by payment link or MPP.
 <!-- COMMUNITY_ADDITIONS_END -->
 
 ---
