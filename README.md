@@ -191,6 +191,7 @@
 
 <!-- COMMUNITY_ADDITIONS_START -->
 <!-- Open a Pull Request adding your Travel MCP server below! Merged PRs are preserved across catalog syncs and promoted into TravelKit.dev with a dedicated listing page & SVG badge. -->
+- **[Inbox eSIM MCP Server](https://inboxesim.com/mcp-docs)** (Official · Direct Booking) `https://inboxesim.com/mcp` — Official keyless MCP server for travel eSIMs in 200+ countries: plan search, prices across about 50 brands, purchase by payment link or MPP.
 <!-- COMMUNITY_ADDITIONS_END -->
 
 ---
