@@ -2,7 +2,7 @@
 
 > Auto-generated weekly from the source-verified **[TravelKit.dev](https://travelkit.dev)** catalog (CC BY 4.0). Every server links to primary documentation, verified origin (`Official` / `Community`), and booking capability.
 
-- **Total Published Travel MCP Servers:** 134 (109 official, 7 first-party TravelKit, 18 community)
+- **Total Published Travel MCP Servers:** 137 (112 official, 7 first-party TravelKit, 18 community)
 - **Direct Booking Capability:** 16 servers — full sourced matrix at **[travelkit.dev/bookable-mcps](https://travelkit.dev/bookable-mcps)**
 - **Live Reachability Status:** **[travelkit.dev/status](https://travelkit.dev/status)** · **9 Keyless Mock Sandboxes:** **[travelkit.dev/mock](https://travelkit.dev/mock)**
 
@@ -48,7 +48,7 @@
 - **[Tripomatic Trip Planner MCP](https://travelkit.dev/mcp/tripomatic-mcp)** (Official · Read-Only) `https://mcp.tripomatic.com/mcp` — Official hosted Tripomatic MCP server to search places, build day-by-day itineraries and edit a user's trips.
 - **[Tripsy MCP Server](https://travelkit.dev/mcp/tripsy-mcp)** (Official · Unknown) `https://mcp.tripsy.app` — Official Tripsy MCP server for reading and editing a user's trips, itineraries, stays, transport, expenses and documents.
 
-### Flights & Aviation (23)
+### Flights & Aviation (24)
 
 - **[AirLabs Flight Data MCP](https://travelkit.dev/mcp/airlabs-mcp)** (Official · Read-Only) — Official local Node.js MCP server from AirLabs for live flight tracking, airline schedules and airport lookups.
 - **[Airportia Flight Tracker](https://travelkit.dev/mcp/airportia-mcp)** (Official · Read-Only) `https://www.airportia.com/mcp` — Free, read-only, no-auth Airportia MCP server for flight status, airport departures and arrivals, routes and airlines.
@@ -63,6 +63,7 @@
 - **[Navan MCP Server](https://travelkit.dev/mcp/navan-mcp)** (Official · Read-Only) `https://mcp.navan.com/mcp` — Official enterprise Navan MCP server providing read-only corporate travel and expense (T&E) intelligence.
 - **[Pegasus Airlines MCP Server](https://travelkit.dev/mcp/pegasus-airlines-mcp)** (Official · Read-Only) `https://mcp.flypgs.com/mcp` — Official Pegasus Airlines remote MCP server for flight search, best deals, PNR & baggage lookup, check-in eligibility and BolBol points.
 - **[Ramp Travel MCP Server](https://travelkit.dev/mcp/ramp-travel-mcp)** (Official · Book + Pay) `https://mcp.ramp.com/mcp` — Official Ramp hosted MCP server exposing corporate travel policy checks, flight/hotel quotes and approval-gated bookings.
+- **[Ryanair Flight Search MCP Server](https://travelkit.dev/mcp/ryanair-mcp)** (Official · Read-Only) `https://services-api.ryanair.com/mcp-server/mcp` — Official keyless, read-only Ryanair Streamable HTTP MCP server for active airports, network routes and flight discovery with ryanair.com links.
 - **[Sabre Developer Hub Documentation MCP Server](https://travelkit.dev/mcp/sabre-developer-hub-docs-mcp)** (Official · Read-Only) `https://developer.mcp.sabre.com/mcp` — Hosted, read-only Sabre MCP server for searching and reading public Sabre Developer Hub API, SDK and guide documentation.
 - **[Sabre MCP Server](https://travelkit.dev/mcp/sabre-mcp)** (Official · Direct Booking) `https://mcp.sabre.com/mcp` — Hosted Sabre MCP server exposing GDS flight and hotel shopping, booking, ticketing and exchange workflows to AI agents.
 - **[Seats.aero MCP Server](https://travelkit.dev/mcp/seats-aero-mcp)** (Official · Read-Only) `https://seats.aero/mcp` — Official hosted MCP server from Seats.aero for searching award flight and hotel points availability across loyalty programs.
@@ -86,7 +87,7 @@
 - **[Swiss public transport MCP (Transport API)](https://travelkit.dev/mcp/opendata-ch-transport-mcp)** (Official · Read-Only) `https://transport.opendata.ch/mcp` — Official Opendata.ch MCP server for Swiss public transport stations, connections and departures with real-time delays.
 - **[Traintrackr](https://travelkit.dev/mcp/traintrackr-mcp)** (Official · Read-Only) `https://traintrackr.live/mcp` — Official Traintrackr MCP server for live GB National Rail departures, platforms, timetables and journey planning.
 
-### Hotels, Lodging & PMS (17)
+### Hotels, Lodging & PMS (19)
 
 - **[Accor (ALL) MCP Connector](https://travelkit.dev/mcp/accor-all-mcp)** (Official · Read-Only) — Official native hotel search MCP connector from Accor (ALL – Accor Live Limitless) for AI assistants such as Claude and ChatGPT.
 - **[Apaleo MCP server](https://travelkit.dev/mcp/apaleo-mcp)** (Official · Unknown) `https://mcp.apaleo.com/mcp` — Hosted Apaleo MCP server exposing the Apaleo PMS API to AI assistants, with OAuth 2.0 and role-based access.
@@ -104,7 +105,9 @@
 - **[Nuitee Connect MCP for AI Agents](https://travelkit.dev/mcp/nuitee-connect-mcp)** (Official · Direct Booking) `https://mcp.liteapi.travel/api/mcp` — Hosted Nuitee Connect (LiteAPI) MCP server with 127 tools for hotel, flight and experience search and booking.
 - **[OwnerRez PMS MCP Server](https://travelkit.dev/mcp/ownerrez-mcp)** (Official · Direct Booking) — Official OwnerRez MCP integration enabling property owners and admins to manage bookings, pricing and guest messages.
 - **[Travelgate AIna Docs MCP](https://travelkit.dev/mcp/travelgate-aina-docs-mcp)** (Official · Read-Only) `https://travelgate.mcp.kapa.ai` — Official Travelgate AIna documentation MCP server (powered by Kapa.ai) for querying Hotel-X GraphQL specs, guides and integration docs from IDEs.
+- **[Trip.com MCP Server (trip-deals)](https://travelkit.dev/mcp/trip-com-mcp)** (Official · Read-Only) `https://ext-agent-api.trip.com/mcp` — Official keyless, read-only Trip.com Streamable HTTP MCP server for hotel, flight, train and airport transfer search with Trip.com booking links.
 - **[trivago MCP server](https://travelkit.dev/mcp/trivago-mcp)** (Official · Unknown) `https://mcp.trivago.com/mcp` — Hosted trivago MCP server with three tools: accommodation search, radius search and destination price trends.
+- **[Vio.com MCP Server](https://travelkit.dev/mcp/vio-com-mcp)** (Official · Checkout Handoff) `https://mcp.vio.com/mcp` — Official Vio.com remote Streamable HTTP MCP server for hotel metasearch, rate comparison, reviews, room details and flexible-date price calendars.
 
 ### maps (10)
 
