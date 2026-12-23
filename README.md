@@ -2,8 +2,8 @@
 
 > Auto-generated weekly from the source-verified **[TravelKit.dev](https://travelkit.dev)** catalog (CC BY 4.0). Every server links to primary documentation, verified origin (`Official` / `Community`), and booking capability.
 
-- **Total Published Travel MCP Servers:** 145 (120 official, 7 first-party TravelKit, 18 community)
-- **Direct Booking Capability:** 16 servers — full sourced matrix at **[travelkit.dev/bookable-mcps](https://travelkit.dev/bookable-mcps)**
+- **Total Published Travel MCP Servers:** 146 (121 official, 7 first-party TravelKit, 18 community)
+- **Direct Booking Capability:** 17 servers — full sourced matrix at **[travelkit.dev/bookable-mcps](https://travelkit.dev/bookable-mcps)**
 - **Live Reachability Status:** **[travelkit.dev/status](https://travelkit.dev/status)** · **9 Keyless Mock Sandboxes:** **[travelkit.dev/mock](https://travelkit.dev/mock)**
 
 ## First-Party TravelKit.dev Suite (Zero API Key)
@@ -32,13 +32,14 @@
 - **[TourRadar MCP Server](https://travelkit.dev/mcp/tourradar-mcp)** (Official · Unknown) `https://ai.tourradar.com/mcp/v2/main` — Official hosted TourRadar MCP server for multi-day organized tour discovery, live pricing and booking handoff.
 - **[Viator MCP](https://travelkit.dev/mcp/viator-mcp)** (Official · Unknown) `https://exp-app-mcp.prod.ep.viator.com/mcp` — Hosted MCP server from Viator with tools to search experiences and fetch experience details.
 
-### car-rental (8)
+### car-rental (9)
 
 - **[ALD Mobility MCP](https://travelkit.dev/mcp/ald-mobility-mcp)** (Official · Read-Only) `https://aldmobility.es/mcp` — Read-only MCP server from ALD Mobility: pickup points, rental terms, fleet with daily prices and quotes in Spain.
 - **[BEEP.rent MCP](https://travelkit.dev/mcp/beep-rent-mcp)** (Official · Direct Booking) `https://mcp.beep.rent/mcp` — Official BEEP.rent MCP server to search, price, book and manage rental cars in Poland; the customer confirms each booking.
 - **[EasyAlgerie Public MCP Server](https://travelkit.dev/mcp/easyalgerie-mcp)** (Official · Read-Only) `https://easyalgerie.com/api/mcp` — Official keyless read-only MCP server for Algeria travel: wilaya car rental listings, flight and ferry routes, hotels and mobile top-up prices.
 - **[HotelsCasa MCP](https://travelkit.dev/mcp/hotelscasa-mcp)** (Official · Read-Only) `https://mcp.hotelscasa.com/mcp` — Official read-only HotelsCasa MCP server: hotels, owner-listed homes and cars, tours, and links for flights and taxis.
 - **[Kristiine Autorent MCP](https://travelkit.dev/mcp/kristiine-autorent-mcp)** (Official · Direct Booking) `https://kristiineautorent.ee/api/mcp` — Official MCP server from Kristiine Autorent to search, quote and book rental cars in Tallinn, Estonia.
+- **[Lexio Rent MCP Server](https://travelkit.dev/mcp/lexio-rent-mcp)** (Official · Direct Booking) `https://api.lexio.rent/mcp` — Official remote MCP server for Lexio Rent vehicle rental software: query availability, rentals, customers, rates and maintenance via OAuth 2.1.
 - **[OctoTrip Rental Cars MCP](https://travelkit.dev/mcp/octotrip-rental-cars-mcp)** (Official · Checkout Handoff) `https://mcp.octotrip.app/rental-cars/mcp` — Free, no-login MCP server from OctoTrip that compares live rental-car offers by category for any pickup location.
 - **[One2Trip MCP](https://travelkit.dev/mcp/one2trip-mcp)** (Official · Read-Only) `https://mcp.one2trip.it/mcp` — Official One2Trip MCP server: an AI travel agent that plans trips from Italy with flights, hotels and car hire.
 - **[Turo Connector](https://travelkit.dev/mcp/turo-mcp)** (Official · Read-Only) — Official Turo connector for Claude that searches vehicles by location, dates and requirements; booking happens on Turo.
