@@ -2,7 +2,7 @@
 
 > Auto-generated weekly from the source-verified **[TravelKit.dev](https://travelkit.dev)** catalog (CC BY 4.0). Every server links to primary documentation, verified origin (`Official` / `Community`), and booking capability.
 
-- **Total Published Travel MCP Servers:** 144 (119 official, 7 first-party TravelKit, 18 community)
+- **Total Published Travel MCP Servers:** 145 (120 official, 7 first-party TravelKit, 18 community)
 - **Direct Booking Capability:** 16 servers — full sourced matrix at **[travelkit.dev/bookable-mcps](https://travelkit.dev/bookable-mcps)**
 - **Live Reachability Status:** **[travelkit.dev/status](https://travelkit.dev/status)** · **9 Keyless Mock Sandboxes:** **[travelkit.dev/mock](https://travelkit.dev/mock)**
 
@@ -32,10 +32,11 @@
 - **[TourRadar MCP Server](https://travelkit.dev/mcp/tourradar-mcp)** (Official · Unknown) `https://ai.tourradar.com/mcp/v2/main` — Official hosted TourRadar MCP server for multi-day organized tour discovery, live pricing and booking handoff.
 - **[Viator MCP](https://travelkit.dev/mcp/viator-mcp)** (Official · Unknown) `https://exp-app-mcp.prod.ep.viator.com/mcp` — Hosted MCP server from Viator with tools to search experiences and fetch experience details.
 
-### car-rental (7)
+### car-rental (8)
 
 - **[ALD Mobility MCP](https://travelkit.dev/mcp/ald-mobility-mcp)** (Official · Read-Only) `https://aldmobility.es/mcp` — Read-only MCP server from ALD Mobility: pickup points, rental terms, fleet with daily prices and quotes in Spain.
 - **[BEEP.rent MCP](https://travelkit.dev/mcp/beep-rent-mcp)** (Official · Direct Booking) `https://mcp.beep.rent/mcp` — Official BEEP.rent MCP server to search, price, book and manage rental cars in Poland; the customer confirms each booking.
+- **[EasyAlgerie Public MCP Server](https://travelkit.dev/mcp/easyalgerie-mcp)** (Official · Read-Only) `https://easyalgerie.com/api/mcp` — Official keyless read-only MCP server for Algeria travel: wilaya car rental listings, flight and ferry routes, hotels and mobile top-up prices.
 - **[HotelsCasa MCP](https://travelkit.dev/mcp/hotelscasa-mcp)** (Official · Read-Only) `https://mcp.hotelscasa.com/mcp` — Official read-only HotelsCasa MCP server: hotels, owner-listed homes and cars, tours, and links for flights and taxis.
 - **[Kristiine Autorent MCP](https://travelkit.dev/mcp/kristiine-autorent-mcp)** (Official · Direct Booking) `https://kristiineautorent.ee/api/mcp` — Official MCP server from Kristiine Autorent to search, quote and book rental cars in Tallinn, Estonia.
 - **[OctoTrip Rental Cars MCP](https://travelkit.dev/mcp/octotrip-rental-cars-mcp)** (Official · Checkout Handoff) `https://mcp.octotrip.app/rental-cars/mcp` — Free, no-login MCP server from OctoTrip that compares live rental-car offers by category for any pickup location.
