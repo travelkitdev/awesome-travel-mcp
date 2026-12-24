@@ -2,8 +2,8 @@
 
 > Auto-generated weekly from the source-verified **[TravelKit.dev](https://travelkit.dev)** catalog (CC BY 4.0). Every server links to primary documentation, verified origin (`Official` / `Community`), and booking capability.
 
-- **Total Published Travel MCP Servers:** 146 (121 official, 7 first-party TravelKit, 18 community)
-- **Direct Booking Capability:** 17 servers — full sourced matrix at **[travelkit.dev/bookable-mcps](https://travelkit.dev/bookable-mcps)**
+- **Total Published Travel MCP Servers:** 147 (122 official, 7 first-party TravelKit, 18 community)
+- **Direct Booking Capability:** 18 servers — full sourced matrix at **[travelkit.dev/bookable-mcps](https://travelkit.dev/bookable-mcps)**
 - **Live Reachability Status:** **[travelkit.dev/status](https://travelkit.dev/status)** · **9 Keyless Mock Sandboxes:** **[travelkit.dev/mock](https://travelkit.dev/mock)**
 
 ## First-Party TravelKit.dev Suite (Zero API Key)
@@ -81,7 +81,7 @@
 - **[VariFlight Aviation MCP](https://travelkit.dev/mcp/variflight-mcp)** (Official · Unknown) `https://ai.variflight.com/servers/aviation/mcp` — Official VariFlight MCP server for flight status, transfers, comfort index, aircraft position, airport weather and fares.
 - **[Wego MCP server](https://travelkit.dev/mcp/wego-mcp)** (Official · Read-Only) `https://mcp.wego.com/public-app/v1/mcp` — Public Wego MCP server for flight and hotel search, timetables, places, public holidays and visa-free destinations.
 
-### Rail, Mobility & Car Rental (10)
+### Rail, Mobility & Car Rental (11)
 
 - **[All Aboard MCP](https://travelkit.dev/mcp/all-aboard-mcp)** (Official · Direct Booking) `https://mcp.allaboard.eu/mcp` — Official All Aboard MCP server to read the docs and GraphQL schema and to search, book and manage European train tickets.
 - **[alltimetables European public transport MCP](https://travelkit.dev/mcp/alltimetables-mcp)** (Official · Unknown) `https://alltimetables.com/mcp` — Official alltimetables MCP server for journey planning and departure boards by train, bus, tram, metro, coach and ferry across Europe.
@@ -93,6 +93,7 @@
 - **[Rome2Rio Connector](https://travelkit.dev/mcp/rome2rio-mcp)** (Official · Read-Only) — Official Rome2Rio connector for Claude comparing door-to-door routes by flight, train, bus, ferry and car, with schedules.
 - **[Swiss public transport MCP (Transport API)](https://travelkit.dev/mcp/opendata-ch-transport-mcp)** (Official · Read-Only) `https://transport.opendata.ch/mcp` — Official Opendata.ch MCP server for Swiss public transport stations, connections and departures with real-time delays.
 - **[Traintrackr](https://travelkit.dev/mcp/traintrackr-mcp)** (Official · Read-Only) `https://traintrackr.live/mcp` — Official Traintrackr MCP server for live GB National Rail departures, platforms, timetables and journey planning.
+- **[Transferise Airport Transfer MCP Server](https://travelkit.dev/mcp/transferise-mcp)** (Official · Direct Booking) `https://transferise.com/mcp` — Official keyless Streamable HTTP MCP server for private airport transfers (Türkiye & global): location search, live fixed quotes and direct booking.
 
 ### Hotels, Lodging & PMS (19)
 
