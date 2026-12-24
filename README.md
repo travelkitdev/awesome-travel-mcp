@@ -3,7 +3,7 @@
 > Auto-generated weekly from the source-verified **[TravelKit.dev](https://travelkit.dev)** catalog (CC BY 4.0). Every server links to primary documentation, verified origin (`Official` / `Community`), and booking capability.
 
 - **Total Published Travel MCP Servers:** 147 (122 official, 7 first-party TravelKit, 18 community)
-- **Direct Booking Capability:** 18 servers — full sourced matrix at **[travelkit.dev/bookable-mcps](https://travelkit.dev/bookable-mcps)**
+- **Direct Booking Capability:** 19 servers — full sourced matrix at **[travelkit.dev/bookable-mcps](https://travelkit.dev/bookable-mcps)**
 - **Live Reachability Status:** **[travelkit.dev/status](https://travelkit.dev/status)** · **9 Keyless Mock Sandboxes:** **[travelkit.dev/mock](https://travelkit.dev/mock)**
 
 ## First-Party TravelKit.dev Suite (Zero API Key)
@@ -140,7 +140,7 @@
 
 - **[Resy MCP App](https://travelkit.dev/mcp/resy-mcp)** (Official · Read-Only) `https://apigw.americanexpress.com/dining/v1/mcp` — Official Resy MCP app that checks real-time restaurant availability, then links to Resy to complete the reservation.
 - **[TableJourney food travel MCP](https://travelkit.dev/mcp/tablejourney-mcp)** (Official · Checkout Handoff) `https://tablejourney.com/mcp` — Public hosted MCP server with verified restaurants, cafes and markets in 200+ cities, food festivals, food tours and stays.
-- **[TableSpark Restaurants MCP](https://travelkit.dev/mcp/tablespark-mcp)** (Official · Read-Only) `https://mcp.tablespark.uk/mcp` — Hosted read-only MCP server for UK independent restaurants on TableSpark: search, menus, hours and live table availability.
+- **[TableSpark Restaurants MCP](https://travelkit.dev/mcp/tablespark-mcp)** (Official · Direct Booking) `https://mcp.tablespark.uk/mcp` — Hosted MCP server for UK independent restaurants on TableSpark: menus, hours, live table availability and collection/delivery order handoff.
 - **[Yelp AI API MCP server](https://travelkit.dev/mcp/yelp-mcp)** (Official · Unknown) — Open-source MCP server from Yelp exposing the Yelp AI API for natural-language local business and restaurant search.
 - **[Zabihah MCP connector](https://travelkit.dev/mcp/zabihah-mcp)** (Official · Read-Only) `https://www.zabihah.com/api/mcp` — Hosted read-only MCP connector for Zabihah's halal restaurant and mosque data, including halal status and prayer times.
 - **[Zomato MCP server](https://travelkit.dev/mcp/zomato-mcp)** (Official · Payments Only) `https://mcp-server.zomato.com/mcp` — Hosted MCP server from Zomato for restaurant discovery, menu browsing, cart building, food ordering and QR code payment.
