@@ -201,6 +201,7 @@
 
 <!-- COMMUNITY_ADDITIONS_START -->
 <!-- Open a Pull Request adding your Travel MCP server below! Merged PRs are preserved across catalog syncs and promoted into TravelKit.dev with a dedicated listing page & SVG badge. -->
+- **[MartLLM MCP Server](https://martllm.com/docs/mcp)** (Official · Payments Only) `https://api.martllm.com/mcp` — Lists media models with prices, quotes a request before generating image, video, music or speech from one prepaid key; no free tier.
 <!-- COMMUNITY_ADDITIONS_END -->
 
 ---
