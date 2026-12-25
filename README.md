@@ -201,6 +201,7 @@
 
 <!-- COMMUNITY_ADDITIONS_START -->
 <!-- Open a Pull Request adding your Travel MCP server below! Merged PRs are preserved across catalog syncs and promoted into TravelKit.dev with a dedicated listing page & SVG badge. -->
+- **[goAFK Travel eSIM MCP Server](https://goafk.io/docs/mcp)** (Official · Checkout Handoff) `https://goafk.io/mcp` — Keyless remote MCP server to search prepaid travel eSIM plans across 148 countries and return no-KYC checkout links (card, Apple Pay, crypto, SBP).
 <!-- COMMUNITY_ADDITIONS_END -->
 
 ---
