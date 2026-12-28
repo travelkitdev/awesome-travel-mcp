@@ -210,6 +210,7 @@
 
 <!-- COMMUNITY_ADDITIONS_START -->
 <!-- Open a Pull Request adding your Travel MCP server below! Merged PRs are preserved across catalog syncs and promoted into TravelKit.dev with a dedicated listing page & SVG badge. -->
+- **[Feivora eSIM Travel Facts MCP Server](https://registry.modelcontextprotocol.io/?q=com.feivora.esim%2Ftravel-facts)** (Official · Read-Only) `https://esim.feivora.com/mcp` — Keyless server with seven tools: phone eSIM check, plugs, EU roaming, time zones, trip data needs, Feivora eSIM plan prices and route maps.
 <!-- COMMUNITY_ADDITIONS_END -->
 
 ---
