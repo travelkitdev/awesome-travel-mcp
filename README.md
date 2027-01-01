@@ -226,6 +226,8 @@
 
 <!-- COMMUNITY_ADDITIONS_START -->
 <!-- Open a Pull Request adding your Travel MCP server below! Merged PRs are preserved across catalog syncs and promoted into TravelKit.dev with a dedicated listing page & SVG badge. -->
+
+- **[UYO eSIM MCP Server](https://www.uyosim.com/en/developers)** (Official · Checkout Handoff) `https://www.uyosim.com/api/mcp` — Keyless remote MCP server to search 2,388 travel eSIM plans across 136 countries and return a hosted guest checkout URL.
 <!-- COMMUNITY_ADDITIONS_END -->
 
 ---
