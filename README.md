@@ -2,7 +2,7 @@
 
 > Auto-generated weekly from the source-verified **[TravelKit.dev](https://travelkit.dev)** catalog (CC BY 4.0). Every server links to primary documentation, verified origin (`Official` / `Community`), and booking capability.
 
-- **Total Published Travel MCP Servers:** 172 (146 official, 8 first-party TravelKit, 18 community)
+- **Total Published Travel MCP Servers:** 173 (147 official, 8 first-party TravelKit, 18 community)
 - **Direct Booking Capability:** 25 servers — full sourced matrix at **[travelkit.dev/bookable-mcps](https://travelkit.dev/bookable-mcps)**
 - **Live Reachability Status:** **[travelkit.dev/status](https://travelkit.dev/status)** · **13 Keyless Mock Sandboxes:** **[travelkit.dev/mock](https://travelkit.dev/mock)**
 
@@ -166,7 +166,7 @@
 - **[Zabihah MCP connector](https://travelkit.dev/mcp/zabihah-mcp)** (Official · Verified Read-Only) `https://www.zabihah.com/api/mcp` — Hosted read-only MCP connector for Zabihah's halal restaurant and mosque data, including halal status and prayer times.
 - **[Zomato MCP server](https://travelkit.dev/mcp/zomato-mcp)** (Official · Payments Only) `https://mcp-server.zomato.com/mcp` — Hosted MCP server from Zomato for restaurant discovery, menu browsing, cart building, food ordering and QR code payment.
 
-### Travel Intelligence, eSIM & Reference Data (13)
+### Travel Intelligence, eSIM & Reference Data (14)
 
 - **[Airport Lounge List MCP Server](https://travelkit.dev/mcp/airport-lounge-list-mcp)** (Official · Declared Non-Booking) `https://mcp.airportloungelist.com/mcp` — Official hosted MCP server for airport lounges: search by airport, access by card or membership, networks and busyness.
 - **[currencyapi MCP Server](https://travelkit.dev/mcp/currencyapi-mcp)** (Official · Declared Non-Booking) `https://api.currencyapi.com/mcp` — Official hosted currencyapi MCP server for live and historical FX rates with public tool listing and key-gated calls.
@@ -181,6 +181,7 @@
 - **[NoIDeSim eSIM MCP Server](https://travelkit.dev/mcp/noidesim-mcp)** (Official · Checkout Handoff) `https://www.noidesim.com/mcp` — Official keyless Streamable HTTP MCP server to search prepaid travel eSIM plans across 195 countries and create orders paid via crypto or Telegram Stars.
 - **[Perk MCP Server](https://travelkit.dev/mcp/perk-mcp)** (Official · Unknown) `https://mcp.perk.com/api/mcp/mcp` — Official Perk (formerly TravelPerk) remote MCP server with OAuth 2.0 PKCE for corporate trips, expenses, invoices, cards and travel policies.
 - **[Sunsy Travel eSIM MCP Server](https://travelkit.dev/mcp/sunsy-esim-mcp)** (Official · Book + Pay) `https://mcp.sunsy.app/buy/mcp` — Official keyless MCP server to shop, pay with Stripe shared payment tokens, activate, top up, invoice and refund travel eSIMs (200+ destinations).
+- **[UYO eSIM MCP Server](https://travelkit.dev/mcp/uyo-esim-mcp)** (Official · Checkout Handoff) `https://www.uyosim.com/api/mcp` — Official keyless Streamable HTTP MCP server to search 2,388 prepaid 5G/4G travel eSIM plans across 136 countries and build hosted guest checkout links.
 
 ### Visa, Entry & Passenger Rights (9)
 
@@ -226,8 +227,6 @@
 
 <!-- COMMUNITY_ADDITIONS_START -->
 <!-- Open a Pull Request adding your Travel MCP server below! Merged PRs are preserved across catalog syncs and promoted into TravelKit.dev with a dedicated listing page & SVG badge. -->
-
-- **[UYO eSIM MCP Server](https://www.uyosim.com/en/developers)** (Official · Checkout Handoff) `https://www.uyosim.com/api/mcp` — Keyless remote MCP server to search 2,388 travel eSIM plans across 136 countries and return a hosted guest checkout URL.
 <!-- COMMUNITY_ADDITIONS_END -->
 
 ---
