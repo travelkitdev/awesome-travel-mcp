@@ -223,6 +223,7 @@
 
 <!-- COMMUNITY_ADDITIONS_START -->
 <!-- Open a Pull Request adding your Travel MCP server below! Merged PRs are preserved across catalog syncs and promoted into TravelKit.dev with a dedicated listing page & SVG badge. -->
+- **[NoIDeSim eSIM MCP Server](https://www.noidesim.com/mcp)** (Official · Checkout Handoff) `https://www.noidesim.com/mcp` — Keyless MCP server to search travel eSIM plans in 190+ countries and create orders paid in crypto or Telegram Stars, no account or ID.
 <!-- COMMUNITY_ADDITIONS_END -->
 
 ---
