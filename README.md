@@ -227,6 +227,7 @@
 
 <!-- COMMUNITY_ADDITIONS_START -->
 <!-- Open a Pull Request adding your Travel MCP server below! Merged PRs are preserved across catalog syncs and promoted into TravelKit.dev with a dedicated listing page & SVG badge. -->
+- **[ReelMap](https://reelmap.io/docs/mcp)** (Official · Read-Only) `https://reelmap.io/mcp` — Beta: extracts places with coordinates and Google Maps links from TikTok, Instagram Reels and YouTube videos (1 credit per analysis).
 <!-- COMMUNITY_ADDITIONS_END -->
 
 ---
